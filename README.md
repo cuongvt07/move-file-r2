@@ -184,3 +184,8 @@ Nếu có vấn đề, kiểm tra:
 2. AWS CLI đã cấu hình profile "r2" chưa  
 3. Python packages đã cài đủ chưa
 4. File Excel có tồn tại và đúng format chưa
+
+
+taskkill /F /IM python.exe 2>$null; echo "Đã dừng các process Python cũ"
+
+python server.py
